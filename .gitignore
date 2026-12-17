@@ -1,0 +1,9 @@
+.DS_Store
+.build-cache/
+ios/build/
+*.ipa
+*.mobileprovision
+*.xcent
+*.o
+*.dylib
+node_modules/

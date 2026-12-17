@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>BiliGuard</title>
+  <style>
+    body {
+      width: 300px;
+      margin: 0;
+      padding: 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: 13px;
+      color: #1f2937;
+      background: #fafafa;
+    }
+    .head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .title { font-weight: 600; font-size: 15px; }
+    .badge { font-size: 11px; color: #2563eb; background: #eff6ff; padding: 2px 8px; border-radius: 999px; }
+    .stats {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #4b5563;
+    }
+    .stats strong { color: #111827; font-size: 15px; }
+    .card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 4px 12px;
+      margin-bottom: 10px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    .row:last-child { border-bottom: none; }
+    .foot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #6b7280; }
+    button {
+      border: 1px solid #d1d5db;
+      background: #fff;
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    button:hover { background: #f3f4f6; }
+  </style>
+</head>
+<body>
+  <div class="head">
+    <span class="title">BiliGuard 守护</span>
+    <span class="badge">纯本地零延迟</span>
+  </div>
+  <div class="stats">
+    <div>本页已藏评论：<strong id="stat-comments">0</strong></div>
+    <div>已拦弹幕：<strong id="stat-danmaku">0</strong></div>
+  </div>
+  <div class="card" id="toggles"></div>
+  <div class="foot">
+    <span>刷新 B 站页生效</span>
+    <button id="open-options">详细规则与词库</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

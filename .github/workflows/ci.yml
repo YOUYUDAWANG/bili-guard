@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify extension sync and JSON validity
+        run: |
+          node scripts/sync-extension-engine.mjs
+          git diff --exit-code extension/
+          node -e "JSON.parse(require('fs').readFileSync('rules/default-rules.json','utf8')); JSON.parse(require('fs').readFileSync('extension/manifest.json','utf8'))"
+      - name: Run unit & protobuf danmaku tests
+        run: |
+          node --test core-js/engine.test.mjs core-js/danmaku-pb.test.mjs
+          node --check extension/src/engine-global.js
+          node --check extension/src/inject.js
+          node --check extension/src/content.js
+          node --check extension/src/popup.js
+          node --check extension/src/options.js

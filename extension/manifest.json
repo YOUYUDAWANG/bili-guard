@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "BiliGuard · B站评论与弹幕守护",
+  "short_name": "BiliGuard",
+  "version": "1.0.0",
+  "description": "纯本地零延迟守护 B 站观影体验：自动隐藏 AI 评论机器人、引流水军、争议吵架楼、串子钓鱼评论与串子弹幕，顶部轻计数可随时复核防误杀。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.bilibili.com/*",
+    "https://raw.githubusercontent.com/*"
+  ],
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "BiliGuard · 评论与弹幕守护"
+  },
+  "options_page": "src/options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.bilibili.com/video/*",
+        "https://www.bilibili.com/bangumi/play/*",
+        "https://www.bilibili.com/list/*",
+        "https://www.bilibili.com/opus/*",
+        "https://t.bilibili.com/*"
+      ],
+      "js": [
+        "src/engine-global.js",
+        "src/inject.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://www.bilibili.com/video/*",
+        "https://www.bilibili.com/bangumi/play/*",
+        "https://www.bilibili.com/list/*",
+        "https://www.bilibili.com/opus/*",
+        "https://t.bilibili.com/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "rules/default-rules.json"
+      ],
+      "matches": [
+        "https://*.bilibili.com/*"
+      ]
+    }
+  ]
+}

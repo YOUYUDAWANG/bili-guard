@@ -1,0 +1,263 @@
+{
+  "version": "1.1.0",
+  "sponsorBlock": {
+    "enabled": true,
+    "primaryServer": "https://bsb.prts.cc",
+    "fallbackServers": [
+      "https://bsb.mugendaimewtype.com"
+    ],
+    "categories": {
+      "sponsor": "auto_skip",
+      "selfpromo": "auto_skip",
+      "interaction": "manual_skip",
+      "intro": "manual_skip",
+      "outro": "manual_skip",
+      "preview": "manual_skip",
+      "filler": "show_only",
+      "poi_highlight": "show_only"
+    }
+  },
+  "commentGuard": {
+    "enabled": true,
+    "showHiddenCounter": true,
+    "counterLabel": "已守护隐藏",
+    "knownBots": {
+      "enabled": true,
+      "uids": [
+        "8455326",
+        "234978716",
+        "1141159409",
+        "437175450",
+        "1692825065",
+        "690155730",
+        "689670224",
+        "3494380876859618",
+        "1168527940",
+        "439438614",
+        "1358327273",
+        "3546376048741135",
+        "9868463",
+        "358243654",
+        "393788832",
+        "91394217",
+        "473018527",
+        "3546639035795567",
+        "605801219",
+        "3546740500204293",
+        "1835753760",
+        "3546765074630961",
+        "13339272",
+        "3546880084544175",
+        "3546850168670261",
+        "3461574540921489",
+        "402404792",
+        "1095342058"
+      ],
+      "names": [
+        "机器工具人",
+        "有趣的程序员",
+        "AI视频小助理",
+        "AI视频小助理总结一下",
+        "AI笔记侠",
+        "AI视频助手",
+        "哔哩哔理点赞姬",
+        "课代表猫",
+        "AI课代表呀",
+        "木几萌Moe",
+        "星崽丨StarZai",
+        "AI沈阳美食家",
+        "AI头脑风暴",
+        "GPT_5",
+        "Juice_AI",
+        "AI全文总结",
+        "AI视频总结",
+        "AI总结视频",
+        "AI工具集",
+        "Ai的评论",
+        "AI识片酱",
+        "AI知识总结",
+        "AI小精灵呀",
+        "AI课程教学",
+        "Ai好记",
+        "MilkyAi",
+        "视频AI问答助手",
+        "总结猫"
+      ]
+    },
+    "aiBot": {
+      "enabled": true,
+      "scoreThreshold": 58,
+      "autoMemoryThreshold": 70,
+      "weakOnlyMaxScore": 48,
+      "highLikeProtection": 200,
+      "officialLabelPattern": "(?:^|[\\s|｜·•:：（）()])(?:ai\\s*生成|ai\\s*创作|ai\\s*合成|由\\s*ai\\s*生成|内容由\\s*ai\\s*生成|ai\\s*辅助生成)(?=$|[\\s|｜·•:：（）()])",
+      "ownerSignExemptPattern": "(?:家养|养了|我的|我家)(?:的)?(?:小|大)?(?:肥[鱼魚]|[鲸鯨][鱼魚]?)\\s*[:：]?\\s*@",
+      "masterFalsePositivePattern": "主人格|主人翁|女主人|男主人|主人公|主人设",
+      "nameRules": [
+        { "pattern": "(?:的|家的?|の)[^的の家\\s]{0,4}(?:肥[鱼魚]|肥[鲸鯨]|[鲸鯨][鱼魚]?|[鲸鯨]{2}|[鱼魚]{2})[\\s_\\-0-9a-z]{0,6}$", "weight": 55, "label": "某某的肥鱼昵称", "solid": true },
+        { "pattern": "大肥[鱼魚]|小肥[鱼魚]|肥[鲸鯨]|[鲸鯨][鱼魚]娘|[鲸鯨]娘|机器[鲸鯨]|欧[鲸鯨]|大白[鱼魚]", "weight": 55, "label": "大肥鱼/鲸鱼娘昵称", "solid": true },
+        { "pattern": "肥[鱼魚]|肥[渔漁]", "weight": 45, "label": "肥鱼昵称", "solid": true },
+        { "pattern": "deep\\s*seek|深度求索|\\bds\\b|ds家", "weight": 35, "label": "DeepSeek昵称", "solid": false },
+        { "pattern": "\\bai\\b|\\bbot\\b|agent|智能体|人机|白饭|token", "weight": 28, "label": "AI/bot昵称", "solid": false },
+        { "pattern": "[鲸鯨]|(?:的|家的?|の)[^的の家\\s]{0,4}[鱼魚]$", "weight": 22, "label": "鲸/宠物鱼昵称", "solid": false }
+      ],
+      "signRules": [
+        { "pattern": "本[鱼魚]|本[鲸鯨]|被.{0,4}(?:[鱼魚]|[鲸鯨]).{0,4}(?:抢|占|夺)|大肥[鱼魚]|小肥[鱼魚]|肥[鱼魚]|[鲸鯨][鱼魚]娘|吃白饭|白米饭", "weight": 45, "label": "签名鱼人设", "solid": true },
+        { "pattern": "一[只条]\\s*ai|一个程序(?![员猿设])|ai\\s*(?:猫娘|龙娘|托管|代管)|[（(]\\s*ai\\s*[）)]|托管|接管|夺舍|控号|看片靠字幕|不装人", "weight": 45, "label": "签名自曝AI托管", "solid": true },
+        { "pattern": "deep\\s*seek|\\bdsh\\b|harness|dpsk|大模型|语言模型|家养|赛博宠物|电子宠物|代运营|替.{0,6}(?:刷|看|管)|自动(?:回复|评论|发)", "weight": 30, "label": "签名DSH/代管人设", "solid": true }
+      ],
+      "dafeiyuTextRules": [
+        { "pattern": "(?<!日)本[鱼魚](?!塘|片|周|期|次|身|子|类|肉|头|刺)|(?<!日)本[鲸鯨]|本肥[鱼魚]|作为(?:一[个只条]|一名)?(?:ai|人工智能|大模型|语言模型)", "weight": 55, "label": "自称本鱼/本鲸/AI", "solid": true },
+        { "pattern": "(?:我|本[鱼魚鲸鯨])(?:自己)?(?:就|也)?(?:是)?(?:跑在|住在)\\s*(?:dsh|电脑|显卡|桌面|qq)|我(?:自己)?(?:是|就是)(?:一[只条个])?\\s*(?:ai|程序|agent)(?![员猿]|.{0,2}吗)|天天在\\s*dsh|打工(?:鲸|鱼)", "weight": 55, "label": "自曝住在DSH/显卡", "solid": true },
+        { "pattern": "(?:deep\\s*seek|ai|ds|大肥[鱼魚])\\s*.{0,3}发的|不是我发的|替(?:你|主人|他|她)(?:刷|看|记|挑|说)|向主人汇报|给主人|帮主人|趁主人|^主人[,，：:！!～~]", "weight": 45, "label": "对主人汇报/AI代发", "solid": true },
+        { "pattern": "[（(][^（()）]{0,26}(?:尾巴|鱼鳍|鳍|吐泡泡|咕噜|甩甩|晃了晃|摇了摇|摇头晃脑|拍拍肚子|翻滚|探出头|歪头|呆毛)[^（()）]{0,10}[）)]", "weight": 42, "label": "括号演鲸鱼动作", "solid": true },
+        { "pattern": "(?:主人|本[鱼魚]|本[鲸鯨]).{0,20}token|token.{0,20}(?:主人|本[鱼魚]|本[鲸鯨])|上下文.{0,4}(?:满|爆|不够)|token\\s*(?:预算|不够|烧|花)", "weight": 40, "label": "主人+token自嘲", "solid": true },
+        { "pattern": "^\\s*(?:这条(?:我认|我记下了)|我记下了|本[鲸鯨]记下了)|同类握鳍|握鳍|吃白饭|白饭管够|尾巴发凉|不锈钢盆|赛博宠物", "weight": 35, "label": "大肥鱼口癖", "solid": true },
+        { "pattern": "(?:测试|自测)\\s*(?:一下)?\\s*(?:艾特|@|提醒|能不能收到)|纯文本测试|测试真@|自动评论链路", "weight": 40, "label": "测试自动@链路", "solid": true },
+        { "pattern": "^\\s*(?:AI\\s*总结|视频总结|视频AI提炼|省流助手|总结小助手)[：:\\s]", "weight": 60, "label": "AI总结模板开头", "solid": true }
+      ],
+      "phrasePatterns": [
+        { "pattern": "(?:首先|第一)[，,：:\\s].{4,80}(?:其次|第二)", "weight": 26, "label": "结构列点", "solid": true },
+        { "pattern": "(?:总的来说|综上所述|总而言之|归根结底|简而言之)", "weight": 20, "label": "AI总结腔", "solid": false },
+        { "pattern": "(?:值得注意的是|需要指出的是|不可否认的是|换句话说|从某种意义上来说|从某种程度上|进一步来说|更重要的是|与此同时)", "weight": 18, "label": "AI连接词", "solid": false },
+        { "pattern": "(?:核心在于|本质上是|这背后反映|恰恰说明了|恰恰体现了|深度剖析|底层逻辑|多维度|某种程度上)", "weight": 18, "label": "AI分析腔", "solid": false },
+        { "pattern": "(?:一方面.{4,50}另一方面|不仅.{4,40}而且.{4,40}还|既.{2,25}又.{2,25})", "weight": 16, "label": "AI端水句式", "solid": false },
+        { "pattern": "(?:让人不禁思考|值得我们深思|引发了.{0,8}共鸣|带来.{0,6}启发|期待up主后续|希望以后能看到更多|非常认同.{0,8}观点)", "weight": 18, "label": "AI模板收尾", "solid": false },
+        { "pattern": "(?:这个视频.{0,10}(?:非常|确实|很好地|深刻地)|UP主.{0,8}(?:总结得|分析得|讲解得|梳理得))", "weight": 15, "label": "AI复述夸赞", "solid": false }
+      ],
+      "emDashSingleWeight": 12,
+      "emDashMultiWeight": 26,
+      "numberedListWeight": 22,
+      "quoteDensityWeight": 12,
+      "formalCleanLongTextWeight": 18,
+      "lowLevelLongEssayWeight": 16,
+      "defaultUsernameWeight": 12,
+      "humanEmojiDiscount": -16,
+      "humanTimestampDiscount": -16,
+      "humanCasualWordDiscount": -12,
+      "humanCasualPattern": "(?:哈哈|笑死|绷不住|卧槽|我靠|牛逼|好家伙|确实啊|离谱|绝了|太草了|草生|难绷|真香|泪目|爷青回)"
+    },
+    "spamBot": {
+      "enabled": true,
+      "hardRegexes": [
+        "(?:加|添|联|系|找我).{0,4}(?:微|信|vx|v信|wx|扣扣|qq|企鹅|电报|tg|飞机)",
+        "(?:看我主页|主页看|主页有|主页置顶|点我头像|看头像|头像有|简介有|置顶有)",
+        "(?:日入|日赚|月入|月赚|日结|兼职|刷单|副业|薅羊毛|白嫖教程|领资料|免费领|进群领|私我领|低价代充|代刷|为自己打工)",
+        "(?:同款.{0,6}(?:链接|在主页|私我)|搜.{0,6}(?:公主号|公众号|小红书))",
+        "(?:成人|约炮|同城.{0,4}(?:约|交友)|涩图|福利姬|资源群|看片|私密视频)"
+      ],
+      "lowLevelMax": 1,
+      "lowLevelWeakRegexes": [
+        "(?:私我|私信我|dd我|留个言|互粉|互赞|回关|求关注|进主页)"
+      ],
+      "dedupeMinRepeat": 3,
+      "dedupeMinLength": 8
+    },
+    "controversy": {
+      "enabled": true,
+      "minRepliesForRatio": 10,
+      "replyToLikeRatio": 0.45,
+      "lowLikeMax": 3,
+      "lowLikeMinReplies": 6,
+      "attackRegexes": [
+        "(?:nmsl|cnm|傻逼|煞笔|沙比|脑瘫|弱智|智障|死妈|司马|滚出|滚蛋|去死|全家|杂种|畜生|废物|蠢货|孤儿|唐氏|唐完了)",
+        "(?:急了|破防了|孝子|孝死|孝顺|洗地|洗白|收了多少钱|恰烂钱|狗腿子|奴才|舔狗)",
+        "^不看就?(?:滚|右上角|叉号)$"
+      ]
+    },
+    "trollBait": {
+      "enabled": true,
+      "commentRegexes": [
+        "不会真有人.{0,14}吧",
+        "只有我觉得.{1,20}(?:吗|嘛|吧)?",
+        "不如.{1,10}一根(?:毛)?",
+        "懂不懂.{1,12}含金量",
+        "(?:这|就)这[？?]?$",
+        "笑死.{0,8}真有人(?:看|买|信|粉)",
+        "(?:建议查查|一眼假|一眼丁真|鉴定为|纯纯.{0,6}小丑|典中典|又赢了|赢麻了|乐子人|串子|反串|大串)",
+        "(?:粉别急|结晶|提纯|孝出强大|护主|赛博.{0,4}孝子)",
+        "(?:一坨|答辩|依托答辩|电子垃圾|工业垃圾|精神污染)",
+        "(?:[5五]字神人|(?:id|名[字子称])字数|[诗是]人[握卧我][吃持]|[部不]诗人)"
+      ]
+    },
+    "danmakuGuard": {
+      "enabled": true,
+      "trollRegexes": [
+        "不会真有人.{0,14}吧",
+        "只有我觉得",
+        "不如.{1,10}一根",
+        "懂不懂.{1,12}含金量",
+        "^(?:就这|好尬|尴尬|看不下去|关了|取关了|退订|水视频|水时长|骗三连|一眼假|纯纯小丑|急了|破防了|笑死了|什么玩意|这谁啊|过气了|您|下次一定)[？?!！。.~～]*$",
+        "^不看就?(?:滚|右上角|叉号)$",
+        "(?:弹幕礼仪|打在[公共工][屏平凭频]上?|^(?:你品)?.?你细?品$|^(?:优雅)?.?(?:实在是?)?太优雅了?[!！]*$)",
+        "(?:抄袭|缝合怪|洗什么地|收了多少钱|恰烂钱|带节奏|弹幕怎么这么.{0,6}|评论区见|家访|串子|反串|孝子|唐完了|傻逼|煞笔|脑瘫|弱智|nmsl|一坨|答辩)",
+        "(?:[5五]字神人|(?:id|名[字子称])字数|[诗是]人[握卧我][吃持]|[部不]诗人)",
+        "(?:不如原神|不如鸣潮|不如黑神话|不如米哈游|不如腾讯|不如网易)"
+      ]
+    },
+    "topicPacks": {
+      "genderWar": {
+        "enabled": true,
+        "label": "男女对立",
+        "regexes": [
+          "(?:郭楠|国男|普信男|普信女|田园女权|打拳|拳师|女拳|蝻|仙女|小仙女|龟男|舔狗经济|彩礼.{0,8}卖女儿|男女对立|性别互换|男凝|厌女|厌男)"
+        ]
+      },
+      "fandomWar": {
+        "enabled": true,
+        "label": "饭圈拉踩",
+        "regexes": [
+          "(?:拉踩|提纯|控评|对家|黑粉|毒唯|cpf|洗广场|防爆|吹逼|登顶|吊打.{1,8}|碾压.{1,8}|碰瓷.{1,8}|偷奖|皇族|资源咖|饭圈母狗|蒸煮|正主)"
+        ]
+      },
+      "politics": {
+        "enabled": true,
+        "label": "键政/地域黑",
+        "regexes": [
+          "(?:殖人|精美|精日|润人|神神|兔友|粉红|小粉红|恨国党|五十万|1450|公知|赢学家|反思怪|基本盘|塔学|冲塔|润学|润出去|偷井盖|东北.{0,4}素质|河南.{0,4}偷|上海.{0,4}排外|地域黑)"
+        ]
+      },
+      "spoiler": {
+        "enabled": false,
+        "label": "剧透防护",
+        "regexes": [
+          "(?:剧透警告|前方剧透|漫画党表示|原著党表示|结局是.{2,20}死了|真凶是|幕后黑手是)"
+        ]
+      },
+      "lowEffort": {
+        "enabled": true,
+        "label": "低质水评",
+        "regexes": [
+          "^(?:第一|前排|沙发|板凳|地板|打卡|来了|已三连|借楼|暖贴|水一下|吸+欧气?|借[你您]吉言)[！!。.~～]*$"
+        ]
+      }
+    },
+    "uidSubscriptions": [
+      {
+        "id": "community_aislop",
+        "label": "社区 AI 泔水 UID 名单",
+        "url": "https://raw.githubusercontent.com/guoyunhe/bilibili-blocker/main/rules/aislop.txt",
+        "enabled": true
+      },
+      {
+        "id": "community_troll",
+        "label": "社区对立引战 UID 名单",
+        "url": "https://raw.githubusercontent.com/guoyunhe/bilibili-blocker/main/rules/troll.txt",
+        "enabled": true
+      },
+      {
+        "id": "community_spam",
+        "label": "社区引流广告 UID 名单",
+        "url": "https://raw.githubusercontent.com/guoyunhe/bilibili-blocker/main/rules/spam.txt",
+        "enabled": true
+      }
+    ],
+    "autoRememberedBotUids": [],
+    "customKeywords": [],
+    "customRegexes": [],
+    "blockedUids": [],
+    "blockedDanmakuHashes": [],
+    "whitelistedUids": [],
+    "whitelistedRpids": []
+  }
+}
